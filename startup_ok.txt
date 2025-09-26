@@ -1,0 +1,7 @@
+# Простой корректный скрипт
+ls -la /tmp
+ls "file with spaces.txt"
+cd /var/log
+exit
+# Строки после exit не выполнятся
+ls should_not_run

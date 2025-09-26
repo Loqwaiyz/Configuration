@@ -1,0 +1,4 @@
+# Скрипт с ошибкой парсинга (несбалансированные кавычки)
+ls "good arg"
+ls "bad arg
+ls should_not_be_executed
